@@ -157,7 +157,7 @@
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-53" value="交易额" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="450" y="1300" width="120" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="w2hfHeFq9jIPhMLzkQzd-54" value="出库单号" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="w2hfHeFq9jIPhMLzkQzd-54" value="&lt;u&gt;出库单号&lt;/u&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="420" y="1500" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-55" value="货物编码" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
@@ -183,6 +183,12 @@
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-62" value="交易额" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="440" y="2270" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w2hfHeFq9jIPhMLzkQzd-64" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="260" y="-2930" as="sourcePoint" />
+            <mxPoint x="310" y="-2980" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
