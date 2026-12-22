@@ -146,13 +146,13 @@
           <mxGeometry x="-70" y="-4150" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-50" value="存储条件" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="-100" y="-3930" width="120" height="80" as="geometry" />
+          <mxGeometry x="-70" y="-4060" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-51" value="库管" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="-90" y="-3820" width="120" height="80" as="geometry" />
+          <mxGeometry x="-60" y="-3970" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-52" value="供应商编号" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="-90" y="-3730" width="120" height="80" as="geometry" />
+          <mxGeometry x="-60" y="-3870" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-53" value="交易额" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="-90" y="-3630" width="120" height="80" as="geometry" />
@@ -406,7 +406,7 @@
             <mxPoint x="-230" y="-3910" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="w2hfHeFq9jIPhMLzkQzd-101" value="" style="endArrow=none;html=1;rounded=0;exitX=0.414;exitY=0.95;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="w2hfHeFq9jIPhMLzkQzd-7" target="w2hfHeFq9jIPhMLzkQzd-51">
+        <mxCell id="w2hfHeFq9jIPhMLzkQzd-101" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="w2hfHeFq9jIPhMLzkQzd-7" target="w2hfHeFq9jIPhMLzkQzd-51">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="-280" y="-3860" as="sourcePoint" />
             <mxPoint x="-230" y="-3910" as="targetPoint" />
