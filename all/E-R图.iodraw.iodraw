@@ -8,10 +8,10 @@
           <mxGeometry x="90" y="20" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-3" value="&lt;strong&gt;货物 Goods&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="330" y="160" width="120" height="60" as="geometry" />
+          <mxGeometry x="90" y="100" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-4" value="&lt;strong&gt;供应商 Supplier&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="560" y="160" width="120" height="60" as="geometry" />
+          <mxGeometry x="90" y="180" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-5" value="&lt;strong&gt;客户 Customer&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="100" y="290" width="120" height="60" as="geometry" />
@@ -23,7 +23,7 @@
           <mxGeometry x="560" y="300" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-8" value="&lt;strong&gt;出库单 OutRecord&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="100" y="430" width="120" height="60" as="geometry" />
+          <mxGeometry x="80" y="570" width="120" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
