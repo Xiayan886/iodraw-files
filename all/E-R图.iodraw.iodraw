@@ -530,16 +530,26 @@
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-123" value="入库" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="-520" y="-3790" width="80" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="w2hfHeFq9jIPhMLzkQzd-124" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+        <mxCell id="w2hfHeFq9jIPhMLzkQzd-124" value="" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=0;entryDx=0;entryDy=0;exitX=0;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="w2hfHeFq9jIPhMLzkQzd-123" target="w2hfHeFq9jIPhMLzkQzd-3">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="-660" y="-3800" as="sourcePoint" />
             <mxPoint x="-610" y="-3850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w2hfHeFq9jIPhMLzkQzd-127" value="Text" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="w2hfHeFq9jIPhMLzkQzd-124">
+          <mxGeometry x="0.048" y="-1" relative="1" as="geometry">
+            <mxPoint x="-1" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-125" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="w2hfHeFq9jIPhMLzkQzd-123" target="w2hfHeFq9jIPhMLzkQzd-7">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="-660" y="-3800" as="sourcePoint" />
             <mxPoint x="-610" y="-3850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w2hfHeFq9jIPhMLzkQzd-126" value="n&lt;div&gt;&lt;br&gt;&lt;/div&gt;" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="w2hfHeFq9jIPhMLzkQzd-125">
+          <mxGeometry x="-0.0048" y="-1" relative="1" as="geometry">
+            <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
       </root>
