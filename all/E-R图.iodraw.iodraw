@@ -53,40 +53,40 @@
           <mxGeometry x="466" y="-2601" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-18" value="货物编码 GoodsId" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="370" y="-250" width="120" height="80" as="geometry" />
+          <mxGeometry x="470" y="-2420" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-19" value="名称" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="370" y="-140" width="120" height="80" as="geometry" />
+          <mxGeometry x="470" y="-2310" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-20" value="规格" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="370" y="-60" width="120" height="80" as="geometry" />
+          <mxGeometry x="470" y="-2230" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-21" value="单价" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="386" y="40" width="120" height="80" as="geometry" />
+          <mxGeometry x="486" y="-2130" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-22" value="库存" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="376" y="140" width="120" height="80" as="geometry" />
+          <mxGeometry x="476" y="-2030" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-23" value="生产日期" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="386" y="250" width="120" height="80" as="geometry" />
+          <mxGeometry x="486" y="-1920" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-24" value="产地" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="370" y="370" width="120" height="80" as="geometry" />
+          <mxGeometry x="470" y="-1800" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-25" value="批次" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="370" y="480" width="120" height="80" as="geometry" />
+          <mxGeometry x="470" y="-1690" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-26" value="型号" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="386" y="585" width="120" height="80" as="geometry" />
+          <mxGeometry x="486" y="-1585" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-27" value="尺寸" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="386" y="680" width="120" height="80" as="geometry" />
+          <mxGeometry x="486" y="-1490" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-28" value="存储要求" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="386" y="780" width="120" height="80" as="geometry" />
+          <mxGeometry x="486" y="-1390" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-29" value="仓位" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="360" y="880" width="120" height="80" as="geometry" />
+          <mxGeometry x="460" y="-1290" width="120" height="80" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
