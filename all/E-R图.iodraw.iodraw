@@ -178,7 +178,7 @@
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-60" value="库管" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="430" y="2080" width="120" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="w2hfHeFq9jIPhMLzkQzd-61" value="" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="w2hfHeFq9jIPhMLzkQzd-61" value="&#xa;客户编号&#xa;&#xa;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="430" y="2180" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-62" value="" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
