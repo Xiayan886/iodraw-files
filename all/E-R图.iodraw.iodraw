@@ -630,7 +630,7 @@
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-143" value="订购" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="-80" y="-2520" width="80" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="w2hfHeFq9jIPhMLzkQzd-144" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+        <mxCell id="w2hfHeFq9jIPhMLzkQzd-144" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" target="w2hfHeFq9jIPhMLzkQzd-143">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="10" y="-2430" as="sourcePoint" />
             <mxPoint x="60" y="-2480" as="targetPoint" />
