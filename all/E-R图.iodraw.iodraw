@@ -527,8 +527,20 @@
             <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="w2hfHeFq9jIPhMLzkQzd-123" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="w2hfHeFq9jIPhMLzkQzd-123" value="入库" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="-520" y="-3790" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="w2hfHeFq9jIPhMLzkQzd-124" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-660" y="-3800" as="sourcePoint" />
+            <mxPoint x="-610" y="-3850" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w2hfHeFq9jIPhMLzkQzd-125" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="-660" y="-3800" as="sourcePoint" />
+            <mxPoint x="-610" y="-3850" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
