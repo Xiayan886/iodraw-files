@@ -630,6 +630,18 @@
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-143" value="订购" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="-80" y="-2520" width="80" height="80" as="geometry" />
         </mxCell>
+        <mxCell id="w2hfHeFq9jIPhMLzkQzd-144" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="10" y="-2430" as="sourcePoint" />
+            <mxPoint x="60" y="-2480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="w2hfHeFq9jIPhMLzkQzd-145" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="w2hfHeFq9jIPhMLzkQzd-143" target="w2hfHeFq9jIPhMLzkQzd-5">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="10" y="-2430" as="sourcePoint" />
+            <mxPoint x="60" y="-2480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
