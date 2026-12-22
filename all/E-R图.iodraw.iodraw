@@ -8,7 +8,7 @@
           <mxGeometry x="170" y="-2821" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-3" value="&lt;strong&gt;货物 Goods&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="100" y="-1920" width="120" height="60" as="geometry" />
+          <mxGeometry x="80" y="-1950" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-4" value="&lt;strong&gt;供应商 Supplier&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="160" y="-970" width="120" height="60" as="geometry" />
@@ -238,7 +238,7 @@
             <mxPoint x="310" y="-2980" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="w2hfHeFq9jIPhMLzkQzd-73" value="" style="endArrow=none;html=1;rounded=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="w2hfHeFq9jIPhMLzkQzd-3">
+        <mxCell id="w2hfHeFq9jIPhMLzkQzd-73" value="" style="endArrow=none;html=1;rounded=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="w2hfHeFq9jIPhMLzkQzd-29" target="w2hfHeFq9jIPhMLzkQzd-3">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="260" y="-2090" as="sourcePoint" />
             <mxPoint x="310" y="-2140" as="targetPoint" />
@@ -304,7 +304,7 @@
             <mxPoint x="310" y="-2140" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="w2hfHeFq9jIPhMLzkQzd-84" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1" source="w2hfHeFq9jIPhMLzkQzd-3" target="w2hfHeFq9jIPhMLzkQzd-18">
+        <mxCell id="w2hfHeFq9jIPhMLzkQzd-84" value="" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="w2hfHeFq9jIPhMLzkQzd-3" target="w2hfHeFq9jIPhMLzkQzd-18">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="260" y="-2090" as="sourcePoint" />
             <mxPoint x="310" y="-2140" as="targetPoint" />
