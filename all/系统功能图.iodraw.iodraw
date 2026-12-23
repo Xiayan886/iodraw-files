@@ -79,8 +79,8 @@
         <mxCell id="TAW1W6Sx3tw79tJ1IoEd-19" value="返回数据/结果提示" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="530" y="230" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="TAW1W6Sx3tw79tJ1IoEd-26" value="Vertical Container" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry y="600" width="200" height="200" as="geometry" />
+        <mxCell id="TAW1W6Sx3tw79tJ1IoEd-26" value="&lt;span style=&quot;color: rgb(31, 41, 55); font-family: &amp;quot;Noto Sans SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, sans-serif; font-size: 16px; text-align: start; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;数据层 SQL Server（数据库 WMS）&lt;/span&gt;" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry y="600" width="820" height="200" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
