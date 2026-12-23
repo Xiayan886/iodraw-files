@@ -49,20 +49,14 @@
             <mxPoint x="440" y="280" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="TAW1W6Sx3tw79tJ1IoEd-15" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="TAW1W6Sx3tw79tJ1IoEd-17" target="TAW1W6Sx3tw79tJ1IoEd-13">
+        <mxCell id="TAW1W6Sx3tw79tJ1IoEd-15" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="TAW1W6Sx3tw79tJ1IoEd-1" target="TAW1W6Sx3tw79tJ1IoEd-13">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="390" y="330" as="sourcePoint" />
             <mxPoint x="440" y="280" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="TAW1W6Sx3tw79tJ1IoEd-16" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="TAW1W6Sx3tw79tJ1IoEd-1" target="TAW1W6Sx3tw79tJ1IoEd-17">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="205" y="200" as="sourcePoint" />
-            <mxPoint x="205" y="290" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="TAW1W6Sx3tw79tJ1IoEd-17" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="170" y="225" width="60" height="30" as="geometry" />
+        <mxCell id="TAW1W6Sx3tw79tJ1IoEd-18" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="220" y="230" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
