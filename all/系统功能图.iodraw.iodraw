@@ -124,7 +124,7 @@
         <mxCell id="TAW1W6Sx3tw79tJ1IoEd-38" value="执行SQL语句" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="220" y="530" width="60" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="TAW1W6Sx3tw79tJ1IoEd-39" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="TAW1W6Sx3tw79tJ1IoEd-39" value="返回记录集/执行结果" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="530" y="530" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
