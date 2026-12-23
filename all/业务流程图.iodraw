@@ -58,10 +58,10 @@
         <mxCell id="sZzieUmzvb_HsYGYY6QZ-18" value="结束" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="590" y="790" width="120" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="sZzieUmzvb_HsYGYY6QZ-19" value="" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+        <mxCell id="sZzieUmzvb_HsYGYY6QZ-19" value="&lt;span style=&quot;color: rgb(31, 41, 55); font-family: &amp;quot;Noto Sans SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, sans-serif; text-align: start; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;选货物，填数量 / 客户&lt;/span&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
           <mxGeometry x="1181" y="190" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="sZzieUmzvb_HsYGYY6QZ-20" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="sZzieUmzvb_HsYGYY6QZ-20" value="&lt;span style=&quot;color: rgb(31, 41, 55); font-family: &amp;quot;Noto Sans SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, sans-serif; font-size: 12.5px; text-align: start; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;校验库存？&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1181" y="300" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="sZzieUmzvb_HsYGYY6QZ-21" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
