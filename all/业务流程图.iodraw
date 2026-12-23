@@ -4,7 +4,7 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="sZzieUmzvb_HsYGYY6QZ-1" value="" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="sZzieUmzvb_HsYGYY6QZ-1" value="&lt;span style=&quot;color: rgb(31, 41, 55); font-family: &amp;quot;Noto Sans SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, sans-serif; font-size: 13px; text-align: start; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;开始&lt;/span&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="70" y="60" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="sZzieUmzvb_HsYGYY6QZ-2" value="登录流程" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
@@ -16,7 +16,7 @@
         <mxCell id="sZzieUmzvb_HsYGYY6QZ-4" value="" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="1181" y="60" width="120" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="sZzieUmzvb_HsYGYY6QZ-5" value="" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+        <mxCell id="sZzieUmzvb_HsYGYY6QZ-5" value="&lt;span style=&quot;color: rgb(31, 41, 55); font-family: &amp;quot;Noto Sans SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, sans-serif; font-size: 12.5px; text-align: start; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;输入账号、密码&lt;/span&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
           <mxGeometry x="70" y="190" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="sZzieUmzvb_HsYGYY6QZ-6" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
