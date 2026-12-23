@@ -91,6 +91,9 @@
         <mxCell id="TAW1W6Sx3tw79tJ1IoEd-29" value="InRecord入库单" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="TAW1W6Sx3tw79tJ1IoEd-26">
           <mxGeometry x="260" y="40" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="TAW1W6Sx3tw79tJ1IoEd-30" value="OutRecord出库单" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="TAW1W6Sx3tw79tJ1IoEd-26">
+          <mxGeometry x="390" y="40" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
