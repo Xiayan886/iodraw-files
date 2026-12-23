@@ -16,6 +16,12 @@
         <mxCell id="tVKH1Ne5O49d6H7vV3V4-4" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="100" y="430" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="tVKH1Ne5O49d6H7vV3V4-5" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="80" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="tVKH1Ne5O49d6H7vV3V4-6" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="260" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
