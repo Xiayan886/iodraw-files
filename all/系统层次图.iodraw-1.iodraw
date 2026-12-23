@@ -8,7 +8,7 @@
           <mxGeometry width="820" height="200" as="geometry" />
         </mxCell>
         <mxCell id="MuDf-gzRC-sEL9HomnoE-2" value="Vertical Container" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry y="310" width="200" height="200" as="geometry" />
+          <mxGeometry y="310" width="640" height="200" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
