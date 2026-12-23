@@ -637,14 +637,8 @@
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-23" value="生产日期" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="-1150" y="-3520" width="120" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="A0zlh0IWcIG_8LI4xShO-3" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="w2hfHeFq9jIPhMLzkQzd-3" target="w2hfHeFq9jIPhMLzkQzd-24">
-          <mxGeometry width="50" height="50" relative="1" as="geometry">
-            <mxPoint x="-791" y="-3800" as="sourcePoint" />
-            <mxPoint x="-1342" y="-3028" as="targetPoint" />
-          </mxGeometry>
-        </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-24" value="产地" style="ellipse;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-1160" y="-3430" width="120" height="80" as="geometry" />
+          <mxGeometry x="-1140" y="-3130" width="120" height="80" as="geometry" />
         </mxCell>
         <mxCell id="A0zlh0IWcIG_8LI4xShO-4" value="" style="endArrow=none;html=1;rounded=0;exitX=0.75;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="w2hfHeFq9jIPhMLzkQzd-3" target="w2hfHeFq9jIPhMLzkQzd-25">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
