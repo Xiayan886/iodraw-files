@@ -34,7 +34,7 @@
         <mxCell id="MuDf-gzRC-sEL9HomnoE-12" value="供应商管理" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="MuDf-gzRC-sEL9HomnoE-1">
           <mxGeometry x="270" y="100" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="MuDf-gzRC-sEL9HomnoE-13" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="MuDf-gzRC-sEL9HomnoE-1">
+        <mxCell id="MuDf-gzRC-sEL9HomnoE-13" value="客户管理" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="MuDf-gzRC-sEL9HomnoE-1">
           <mxGeometry x="400" y="100" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="MuDf-gzRC-sEL9HomnoE-14" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="MuDf-gzRC-sEL9HomnoE-1">
