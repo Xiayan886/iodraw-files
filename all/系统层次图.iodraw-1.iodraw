@@ -82,10 +82,10 @@
         <mxCell id="MuDf-gzRC-sEL9HomnoE-26" value="Supplier供应商" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="MuDf-gzRC-sEL9HomnoE-3">
           <mxGeometry x="680" y="50" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="MuDf-gzRC-sEL9HomnoE-27" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="MuDf-gzRC-sEL9HomnoE-3">
+        <mxCell id="MuDf-gzRC-sEL9HomnoE-27" value="Customer客户" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="MuDf-gzRC-sEL9HomnoE-3">
           <mxGeometry x="10" y="130" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="MuDf-gzRC-sEL9HomnoE-28" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="MuDf-gzRC-sEL9HomnoE-3">
+        <mxCell id="MuDf-gzRC-sEL9HomnoE-28" value="HomeAdmin库房-管理" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="MuDf-gzRC-sEL9HomnoE-3">
           <mxGeometry x="140" y="130" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="MuDf-gzRC-sEL9HomnoE-29" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="MuDf-gzRC-sEL9HomnoE-3">
