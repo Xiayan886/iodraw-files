@@ -17,7 +17,7 @@
           <mxGeometry x="-60" y="-2260" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-6" value="&lt;strong&gt;库房 House&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-790" y="-2880" width="120" height="60" as="geometry" />
+          <mxGeometry x="-830" y="-2940" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-7" value="&lt;strong&gt;入库单 InRecord&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="-460" y="-4210" width="120" height="60" as="geometry" />
