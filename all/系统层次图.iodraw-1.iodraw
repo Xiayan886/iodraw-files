@@ -10,7 +10,7 @@
         <mxCell id="MuDf-gzRC-sEL9HomnoE-2" value="&lt;span style=&quot;color: rgb(31, 41, 55); font-family: &amp;quot;Noto Sans SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, sans-serif; font-size: 16px; text-align: start; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;数据访问层 DAL&lt;/span&gt;" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry y="320" width="820" height="200" as="geometry" />
         </mxCell>
-        <mxCell id="MuDf-gzRC-sEL9HomnoE-3" value="Vertical Container" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="MuDf-gzRC-sEL9HomnoE-3" value="&lt;span style=&quot;color: rgb(31, 41, 55); font-family: &amp;quot;Noto Sans SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, sans-serif; font-size: 16px; text-align: start; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;数据层 SQL Server（数据库 WMS）&lt;/span&gt;" style="swimlane;whiteSpace=wrap;html=1;startSize=23;" vertex="1" parent="1">
           <mxGeometry y="640" width="820" height="200" as="geometry" />
         </mxCell>
       </root>
