@@ -124,6 +124,9 @@
         <mxCell id="MuDf-gzRC-sEL9HomnoE-36" value="执行SQl语句" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="220" y="570" width="60" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="MuDf-gzRC-sEL9HomnoE-37" value="返回记录集/执行结果" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="540" y="570" width="60" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
