@@ -19,6 +19,9 @@
         <mxCell id="TAW1W6Sx3tw79tJ1IoEd-5" value="入库管理" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="TAW1W6Sx3tw79tJ1IoEd-1">
           <mxGeometry x="390" y="30" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="TAW1W6Sx3tw79tJ1IoEd-6" value="出库管理" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="TAW1W6Sx3tw79tJ1IoEd-1">
+          <mxGeometry x="520" y="30" width="120" height="60" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
