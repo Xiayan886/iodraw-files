@@ -56,7 +56,7 @@
           <mxGeometry x="180" y="150" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="MuDf-gzRC-sEL9HomnoE-19" value="权限限制，管理员增删改，用户只读" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="MuDf-gzRC-sEL9HomnoE-2">
-          <mxGeometry x="384" y="140" width="60" height="30" as="geometry" />
+          <mxGeometry x="376" y="150" width="76" height="30" as="geometry" />
         </mxCell>
         <mxCell id="MuDf-gzRC-sEL9HomnoE-3" value="&lt;span style=&quot;color: rgb(31, 41, 55); font-family: &amp;quot;Noto Sans SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, sans-serif; font-size: 16px; text-align: start; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;数据层 SQL Server（数据库 WMS）&lt;/span&gt;" style="swimlane;whiteSpace=wrap;html=1;startSize=23;" vertex="1" parent="1">
           <mxGeometry y="640" width="820" height="200" as="geometry" />
