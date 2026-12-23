@@ -26,10 +26,10 @@
           <mxGeometry x="10" y="250" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="I-_MhbGKR4vEGp3lV3gk-8" value="&lt;span style=&quot;color: rgb(31, 41, 55); font-family: &amp;quot;Noto Sans SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, sans-serif; font-size: 13px; text-align: start; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;人员管理&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="10" y="360" width="120" height="60" as="geometry" />
+          <mxGeometry x="10" y="350" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="I-_MhbGKR4vEGp3lV3gk-9" value="&lt;span style=&quot;color: rgb(31, 41, 55); font-family: &amp;quot;Noto Sans SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, sans-serif; font-size: 13px; text-align: start; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;库房管理&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="10" y="450" width="120" height="60" as="geometry" />
+          <mxGeometry x="10" y="440" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="I-_MhbGKR4vEGp3lV3gk-10" value="&lt;span style=&quot;color: rgb(31, 41, 55); font-family: &amp;quot;Noto Sans SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, sans-serif; font-size: 13px; text-align: start; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;供应商管理&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="10" y="540" width="120" height="60" as="geometry" />
@@ -58,11 +58,14 @@
         <mxCell id="I-_MhbGKR4vEGp3lV3gk-18" value="&lt;span style=&quot;color: rgb(31, 41, 55); font-family: &amp;quot;Noto Sans SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, sans-serif; font-size: 13px; text-align: start; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;权限控制&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="760" y="480" width="120" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="I-_MhbGKR4vEGp3lV3gk-19" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="I-_MhbGKR4vEGp3lV3gk-1">
+        <mxCell id="I-_MhbGKR4vEGp3lV3gk-19" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="I-_MhbGKR4vEGp3lV3gk-4" target="I-_MhbGKR4vEGp3lV3gk-1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="380" y="110" as="sourcePoint" />
             <mxPoint x="430" y="60" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="I-_MhbGKR4vEGp3lV3gk-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.61;entryY=0.947;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="I-_MhbGKR4vEGp3lV3gk-10" target="I-_MhbGKR4vEGp3lV3gk-10">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
