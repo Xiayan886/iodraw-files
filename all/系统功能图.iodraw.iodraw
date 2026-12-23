@@ -46,6 +46,9 @@
         <mxCell id="TAW1W6Sx3tw79tJ1IoEd-20" value="&lt;span style=&quot;color: rgb(31, 41, 55); font-family: &amp;quot;Noto Sans SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, sans-serif; font-size: 13px; text-align: start; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;DBHelper&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="TAW1W6Sx3tw79tJ1IoEd-13">
           <mxGeometry x="10" y="80" width="120" height="60" as="geometry" />
         </mxCell>
+        <mxCell id="TAW1W6Sx3tw79tJ1IoEd-21" value="&lt;span style=&quot;color: rgb(31, 41, 55); font-family: &amp;quot;Noto Sans SC&amp;quot;, &amp;quot;Microsoft YaHei&amp;quot;, sans-serif; font-size: 13px; text-align: start; white-space: nowrap; background-color: rgb(255, 255, 255);&quot;&gt;Permission&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="TAW1W6Sx3tw79tJ1IoEd-13">
+          <mxGeometry x="340" y="80" width="120" height="60" as="geometry" />
+        </mxCell>
         <mxCell id="TAW1W6Sx3tw79tJ1IoEd-14" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="TAW1W6Sx3tw79tJ1IoEd-13" target="TAW1W6Sx3tw79tJ1IoEd-1">
           <mxGeometry width="50" height="50" relative="1" as="geometry">
             <mxPoint x="390" y="330" as="sourcePoint" />
