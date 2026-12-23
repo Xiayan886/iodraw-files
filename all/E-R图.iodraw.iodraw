@@ -8,10 +8,10 @@
           <mxGeometry x="-780" y="-2361" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-3" value="&lt;strong&gt;货物 Goods&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-796" y="-3550" width="120" height="60" as="geometry" />
+          <mxGeometry x="-820" y="-3660" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-4" value="&lt;strong&gt;供应商 Supplier&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-1010" y="-4220" width="120" height="60" as="geometry" />
+          <mxGeometry x="-960" y="-4210" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-5" value="&lt;strong&gt;客户 Customer&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="-60" y="-2260" width="120" height="60" as="geometry" />
@@ -20,7 +20,7 @@
           <mxGeometry x="-770" y="-2730" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-7" value="&lt;strong&gt;入库单 InRecord&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="-390" y="-4220" width="120" height="60" as="geometry" />
+          <mxGeometry x="-460" y="-4210" width="120" height="60" as="geometry" />
         </mxCell>
         <mxCell id="w2hfHeFq9jIPhMLzkQzd-8" value="&lt;strong&gt;出库单 OutRecord&lt;/strong&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="-90" y="-3000" width="120" height="60" as="geometry" />
